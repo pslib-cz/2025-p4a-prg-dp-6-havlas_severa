@@ -1,0 +1,73 @@
+## =========================
+## .NET / C# GitIgnore
+## =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.rsuser
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# MonoDevelop
+*.pidb
+*.svd
+*.userprefs
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+
+# Publish output
+**/publish/
+**/wwwroot/lib/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# DotCover
+*.dotCover
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# SQL Server
+*.mdf
+*.ldf
+
+# Secrets
+secrets.json
